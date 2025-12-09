@@ -68,5 +68,6 @@ Ce projet a pour but :
 * de travailler le design d’interface sur écran OLED
 * de construire un boîtier physique complet
 
+--- 
 
 *Projet réalisé en 2024/2025, en 1ère année à l'école Hexagone.*
